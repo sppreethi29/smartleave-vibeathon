@@ -1,0 +1,5 @@
+# Copy this file to application-local.properties and fill in your local MySQL credentials.
+# application-local.properties is git-ignored so passwords are never committed.
+
+spring.datasource.username=your_mysql_username
+spring.datasource.password=your_mysql_password
